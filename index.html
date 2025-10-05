@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>home</title>
+</head>
+<body class="bg-white">
+    <div class=" w-11/12 mx-auto py-7 max-w-lg">
+        <!-- Header -->
+        <div class="flex justify-between items-center">
+            <img src="public/layout-dashboard.svg" />
+            <h1 class="font-bold text-2xl">HOME</h1>
+            <img src="public/profile css.jpg" class="w-16 h-16 rounded-full"/>
+        </div>
+
+           <!--Total Balance  -->
+        <div class="flex justify-center bg-gradient-to-r from-pink-400 to-yellow-300 mb-10 mt-7 px-6 py-9 rounded-xl border-2 border-black">
+            <div class="flex-col">
+                <h2 class="text-2xl font-semibold">Total Balance</h2>
+                <h3 class="text-xl font-bold mt-2">Rp 150.000</h3>
+            </div>    
+        </div>
+
+        <!-- Income & Outcome -->
+        <div class="flex justify-around mb-10 bg-gray-900 px-6 py-9 rounded-lg">
+            <!-- Income -->
+            <div class="flex bg-gradient-to-r from-blue-400 to-purple-400 transition transform duration-300 hover:from-blue-500 hover:to-purple-500 hover:text-yellow-300 px-6 py-4 rounded-xl gap-3 border-3 border-yellow-500 font-semibold items-center ">
+                <img src="public/profile/caret-down.svg"/ class="h-5 w-5">
+                
+                <div>
+                    <p>Income</p>
+                    <p>Rp 80.000</p>
+                </div>
+            </div>
+            
+            <!-- Outcome -->
+            <div class="flex bg-gradient-to-r from-blue-400 to-purple-400 transition transform duration-300 hover:from-blue-500 hover:to-purple-500 hover:text-yellow-300 px-6 py-4 rounded-xl gap-3 border-3 border-yellow-500 font-semibold">
+                <img src="public/profile/caret-up.svg"/>
+        
+                <div>
+                    <p>Outcome</p>
+                    <p>Rp 70.000</p>
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- Last Activity -->
+         <div class="bg-pink-300 px-5 py-7 rounded-lg border-2 border-black">
+             <div class="flex justify-between">
+                 <p class="font-bold text-xl">Last Activity</p>
+                 <p class="font-semibold">See All</p>
+                </div>
+                
+                <!-- etc -->
+                <div class="flex justify-between mt-8">
+                    <img src="public/shopping.svg" class="ml-3 bg-yellow-300 py-2 px-4 rounded-lg"/>
+                    <div class="flex-col mr-13">
+                        <p>Shopping</p>
+                        <p>June 33</p>
+                    </div>    
+                        <P>Rp 40.000</P>
+                </div>
+                
+                <div class="flex justify-between mt-8">
+                    <img src="public/backpack.svg" class="ml-3 bg-black py-2 px-4 rounded-lg"/>
+                    <div class="flex-col">
+                        <p>Freelance Design</p>
+                        <p>June 32</p>
+                    </div>    
+                        <P>Rp 10.000</P>
+                </div>
+                
+                <div class="flex justify-between mt-8">
+                    <img src="public/camera.svg" class="ml-3 bg-yellow-300 py-2 px-4 rounded-lg"/>
+                    <div class="flex-col mr-13">
+                        <p>Movie</p>
+                        <p>June 31</p>
+                    </div>    
+                        <P>Rp 20.000</P>
+                </div>
+                
+            </div>
+    </div>
+
+</body>
+</html>
